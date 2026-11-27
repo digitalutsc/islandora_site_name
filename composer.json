@@ -3,7 +3,5 @@
   "type": "drupal-module",
   "description": "Search API processor for indexing Islandora site names with Solr.",
   "keywords": ["Drupal"],
-  "require": {
-    "drupal/core": "^10 || ^11"
-  }
+  "require": {}
 }
